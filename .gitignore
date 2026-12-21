@@ -1,0 +1,11 @@
+# fjordsmith local ignores (2c93ad)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+coverage.xml
